@@ -1,13 +1,13 @@
 #include<stdio.h>
-int main()
-{
-    int n,k=1;
-    scanf("%d",&n);
-    for(int i=1;i<=n;i++){
-        for(int j=1;j<=k;j++){
-            printf("* ");
-        }
-        k++;
-        printf("\n");
+int main(){
+    FILE *ptr;
+    ptr=fopen("C:\\Users\\student\\Desktop\\NGP.txt","w");
+    if(ptr==NULL){
+        printf("File is not found");
+        return 0;
+
     }
+    fprintf (ptr,"guna");
+    fclose(ptr);
+    printf("Confirmed");
 }

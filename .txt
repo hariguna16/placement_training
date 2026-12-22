@@ -1,2 +1,3 @@
 dreamieultra.dreamdart.io
 https://github.com/hariguna16/placement_training.git
+// we use getchar()get the input from the user(scanf)else enter are stored so use getchar()
