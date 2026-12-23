@@ -1,3 +1,12 @@
 dreamieultra.dreamdart.io
 https://github.com/hariguna16/placement_training.git
 // we use getchar()get the input from the user(scanf)else enter are stored so use getchar()
+dreamdart
+it is used to store function in heap
+4 function
+malloc()
+calloc()
+realloc()
+free()
+when the array created using malloc() the array have a random value.use to * define the number of boxes.
+when the array created using calloc() the array would be 0,use to define the number of boxes
